@@ -23,7 +23,8 @@ Traceback
 nodejs
 npm
 fediverse
-readmeautowired
+readme
+autowired
 datastore
 di
 FrankenPHP

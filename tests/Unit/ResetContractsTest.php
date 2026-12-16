@@ -1,10 +1,10 @@
 <?php
 
-namespace PHPNomad\Tests\Unit;
+namespace PHPNomad\Di\Tests\Unit;
 
 use PHPNomad\Di\Interfaces\CanReset;
 use PHPNomad\Di\Interfaces\Resetter;
-use PHPNomad\Core\Tests\TestCase;
+use PHPNomad\Di\Tests\TestCase;
 
 class ResetContractsTest extends TestCase
 {

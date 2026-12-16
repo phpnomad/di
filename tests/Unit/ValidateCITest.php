@@ -1,8 +1,8 @@
 <?php
 
-namespace PHPNomad\Tests\Unit;
+namespace PHPNomad\Di\Tests\Unit;
 
-use PHPNomad\Core\Tests\TestCase;
+use PHPNomad\Di\Tests\TestCase;
 
 class ValidateCITest extends TestCase
 {
